@@ -1,0 +1,7 @@
+L1=(5,3,7,2,0,2,5,3,7)
+print(max(L1))
+print(min(L1))
+print(sum(L1))
+print(len(L1))
+print(L1.count(2))
+print(L1.index(2))
